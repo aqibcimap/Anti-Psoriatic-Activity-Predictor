@@ -33,14 +33,14 @@ streamlit run app.py
 Install Python 3.10 (64-bit) and Java. Ensure Python and Java are added to the system PATH.
 
 ```cmd
-python -m venv venv
+python3 -m venv venv
 venv\Scripts\activate
 
-python -m pip install --upgrade pip
+python3 -m pip install --upgrade pip
 pip install -r requirements.txt
 
 java -version
-streamlit run app.py
+streamlit run app.py or py -3 -m streamlit run app.py
 ```
 
 ### 3. Accessing the Application
