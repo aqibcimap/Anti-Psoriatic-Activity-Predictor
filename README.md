@@ -1,2 +1,63 @@
 # APA-Predictor
-The study developed comparative 2D-QSAR models (MLR, KNN, PLS, SVR, and XGBoost) to predict the anti-17A. psoriatic activity of aromatic plant essential oil compounds against IL-Among these, MLR showed the best performance (r2train: 0.96, r2test: 0.95, and Q2LOO: 0.87). The model was deployed as the ‘Anti-Psoriatic Activity Predictor
+
+The present study developed and evaluated comparative 2D-QSAR models, including Multiple Linear Regression (MLR), K-Nearest Neighbors (KNN), Partial Least Squares (PLS), Support Vector Regression (SVR), and Extreme Gradient Boosting (XGBoost), to predict the anti-psoriatic activity of aromatic plant essential oil compounds targeting IL-17A. Among the evaluated models, MLR demonstrated the best predictive performance, with an R²train of 0.96, R²test of 0.95, and Q²LOO of 0.87.
+
+Based on the selected MLR model, we developed **APA-Predictor (Anti-Psoriatic Activity Predictor)**, a user-friendly application for predicting the anti-psoriatic activity of chemical compounds from their molecular structures.
+
+## Installation and Requirements
+
+### System Requirements
+
+- Python 3.10 (64-bit recommended)
+- Java Runtime Environment (JRE) or Java Development Kit (JDK)
+- Internet connection for initial package installation
+
+### 1. Linux (Ubuntu)
+
+```bash
+sudo apt update
+sudo apt install python3 python3-pip python3-venv default-jre -y
+
+python3 -m venv venv
+source venv/bin/activate
+
+python -m pip install --upgrade pip
+pip install -r requirements.txt
+
+java -version
+streamlit run app.py
+```
+
+### 2. Windows (Command Prompt)
+
+Install Python 3.10 (64-bit) and Java. Ensure Python and Java are added to the system PATH.
+
+```cmd
+python -m venv venv
+venv\Scripts\activate
+
+python -m pip install --upgrade pip
+pip install -r requirements.txt
+
+java -version
+streamlit run app.py
+```
+
+### 3. Accessing the Application
+
+After running the application, open the following address in your web browser:
+
+http://localhost:8501
+
+### 4. Required Project Files
+
+Ensure that the following files are present in the project directory:
+
+- app.py
+- requirements.txt
+- mlr_model.pkl
+- selected_features.pkl
+- csir_logo.png
+- cimap_logo.png
+
+**Note:** Java is required for PaDEL molecular descriptor calculations. The scikit-learn version should be compatible with the version used to train and save the MLR model.
