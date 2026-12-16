@@ -61,3 +61,19 @@ Ensure that the following files are present in the project directory:
 - cimap_logo.png
 
 **Note:** Java is required for PaDEL molecular descriptor calculations. The scikit-learn version should be compatible with the version used to train and save the MLR model.
+
+### 5. Work Supervised by
+
+This work was supervised by:
+
+**Dr. Feroz Khan**  
+Sr. Principal Scientist (Corresponding Author of the forthcoming publication)  
+Technology Dissemination and Computational Biology Division  
+CSIR-Central Institute of Medicinal and Aromatic Plants (CSIR-CIMAP)  
+P.O. CIMAP, Kukrail Picnic Spot Road, Lucknow–226015, Uttar Pradesh, India  
+**Email:** f.khan@cimap.res.in; fkhan.cimap@csir.res.in
+
+### 6. Acknowledgements
+
+The authors acknowledge the Director, CSIR-CIMAP, Lucknow, for providing essential research facilities and support. The authors also gratefully acknowledge the Council of Scientific and Industrial Research (CSIR), New Delhi, India, for financial support at CSIR-CIMAP, Lucknow.
+
