@@ -75,5 +75,5 @@ P.O. CIMAP, Kukrail Picnic Spot Road, Lucknow–226015, Uttar Pradesh, India
 
 ### 6. Acknowledgements
 
-The authors acknowledge the Director, CSIR-CIMAP, Lucknow, for providing essential research facilities and support. The authors also gratefully acknowledge the Council of Scientific and Industrial Research (CSIR), New Delhi, India, for financial support at CSIR-CIMAP, Lucknow.
+The authors acknowledge the Director, CSIR-CIMAP, Lucknow, for providing essential research facilities and support. The authors also gratefully acknowledge the Council of Scientific and Industrial Research (CSIR), New Delhi, India, for financial support at CSIR-CIMAP, Lucknow. Author Aqib Sarfraz is thankful to the CSIR, New Delhi, for financial support through the Aroma Mission Phase-III (HCP-0007) project at CSIR-CIMAP, Lucknow.
 
